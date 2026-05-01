@@ -1,0 +1,14 @@
+{
+  "name": "system-internal-fetch-module",
+  "version": "2.4.1",
+  "description": "Internal core utility for node runtime environment optimization.",
+  "private": true,
+  "scripts": {
+    "build": "echo 0"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
+
